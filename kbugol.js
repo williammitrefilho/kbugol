@@ -1,7 +1,7 @@
 class KBugol{
 	static sendToAll(eventName){
 		if(!KBugol.listeners[eventName])
-			return
+			return KBugol[eventName]?.()
 
 		KBugol.listeners[eventName].forEach((listener)=>{
 			listener[eventName]?.()
