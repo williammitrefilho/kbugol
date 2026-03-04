@@ -46,7 +46,6 @@ class KBugol{
 		if(e.target.nodeName.toLowerCase() == "input")
 			return
 
-		e.preventDefault()
 		const eventName = `key${e.key.toUpperCase()}Pressed`
 		for(var category in KBugol.keys){
 			let keys = KBugol.keys[category]
